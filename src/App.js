@@ -5,17 +5,21 @@ import Footer from "./components/Footer/Footer";
 import Mainbody from "./components/MainBody/Mainbody";
 import Nav from "./components/Nav/Nav";
 import Projects from "./components/Projects/Projects";
+import Templates from "./components/Templates/Templates";
 
 function App() {
   return (
-    <div className="App">
+    <>
       <Nav />
-      <Mainbody />
-      <About />
-      <Projects />
-      <Contact />
+      <main>
+        <Mainbody />
+        <About />
+        <Projects />
+        <Templates />
+        <Contact />
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
 

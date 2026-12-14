@@ -1,15 +1,40 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed&family=Roboto:wght@300;400&display=swap");
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed&family=Roboto:wght@300&family=Ropa+Sans&display=swap");
+/* Same colours and shapes as the baroon store. */
+:root {
+  --bg: #faf9f6;
+  --card: #fff;
+  --text: #1b1d1c;
+  --muted: #5d6361;
+  --line: #e3e1da;
+  --accent: #1f4e79;
+  --on: #fff;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121413;
+    --card: #1b1e1d;
+    --text: #eceeed;
+    --muted: #a3aaa7;
+    --line: #2e3331;
+    --accent: #8fc0ec;
+    --on: #0d1b27;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
 body {
   margin: 0;
-  font-family: "Roboto", sans-serif;
-  font-family: "Roboto Condensed", sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  box-sizing: border-box;
-  padding: 0;
-}
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
-    monospace;
+  background: var(--bg);
+  color: var(--text);
+  font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
 }

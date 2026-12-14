@@ -1,3 +1,4 @@
+import HTML from "../assets/HTML5_Badge.svg.png";
 import CSS from "../assets/CSS.png";
 import Firebase from "../assets/firebase.png";
 import Git from "../assets/git.png";
@@ -13,8 +14,7 @@ import Typescript from "../assets/typescript.png";
 export const languagesData = [
   {
     id: 1,
-    languageImage:
-      "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/240px-HTML5_Badge.svg.png",
+    languageImage: HTML,
     languageName: "HTML",
   },
   {
