@@ -1,15 +1,15 @@
-import HTML from "../assets/HTML5_Badge.svg.png";
-import CSS from "../assets/CSS.png";
-import Firebase from "../assets/firebase.png";
-import Git from "../assets/git.png";
-import JavaScript from "../assets/javascript.png";
-import NextJs from "../assets/nextjs.png";
-import ReactLogo from "../assets/react.png";
-import Redux from "../assets/redux.jpg";
-import SASS from "../assets/sass.png";
-import Tailwind from "../assets/TailwindCSS.png";
-import Bootstrap from "../assets/Bootstrap.png";
-import Typescript from "../assets/typescript.png";
+import HTML from "../assets/tech/html.webp";
+import CSS from "../assets/tech/css.webp";
+import Firebase from "../assets/tech/firebase.webp";
+import Git from "../assets/tech/git.webp";
+import JavaScript from "../assets/tech/javascript.webp";
+import NextJs from "../assets/tech/nextjs.webp";
+import ReactLogo from "../assets/tech/react.webp";
+import Redux from "../assets/tech/redux.webp";
+import SASS from "../assets/tech/sass.webp";
+import Tailwind from "../assets/tech/tailwind.webp";
+import Bootstrap from "../assets/tech/bootstrap.webp";
+import Typescript from "../assets/tech/typescript.webp";
 
 export const languagesData = [
   {

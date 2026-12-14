@@ -1,5 +1,6 @@
 import React from "react";
 import Resume from "../assets/CurrentResume.pdf";
+import Words from "../Ui/Words";
 
 export default function Mainbody() {
   const startDate = new Date(2021, 7, 1);
@@ -12,30 +13,32 @@ export default function Mainbody() {
   ];
 
   return (
-    <section className="section wrap hero">
-      <p className="kind">Hello, I am</p>
-      <h1>Firdeus Gjepali</h1>
-      <p className="lead">Frontend Developer</p>
-      <div className="actions">
-        <a className="button" href="#projects">
-          My projects
-        </a>
-        <a className="button secondary" href="https://github.com/FirdeusGj" target="_blank" rel="noreferrer">
-          GitHub
-        </a>
-        <a className="button secondary" href={Resume} target="_blank" rel="noreferrer">
-          Resume
-        </a>
-        <a
-          className="button secondary"
-          href="https://www.linkedin.com/in/firdeus-gjepali-832869245/"
-          target="_blank"
-          rel="noreferrer"
-        >
-          LinkedIn
-        </a>
+    <section className="wrap hero">
+      <div>
+        <p className="label reveal">Hello, I am</p>
+        <Words as="h1" parts={["Firdeus", { text: "Gjepali", className: "accent" }]} />
+        <p className="role reveal d3">Frontend Developer</p>
+        <div className="actions reveal d4">
+          <a className="button down" href="#projects">
+            My projects
+          </a>
+          <a className="button secondary" href="https://github.com/FirdeusGj" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a className="button secondary" href={Resume} target="_blank" rel="noreferrer">
+            Resume
+          </a>
+          <a
+            className="button secondary"
+            href="https://www.linkedin.com/in/firdeus-gjepali-832869245/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
       </div>
-      <dl className="stats">
+      <dl className="stats reveal d2">
         {stats.map(([value, label]) => (
           <div key={label}>
             <dt>{label}</dt>
